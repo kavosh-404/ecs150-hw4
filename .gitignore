@@ -1,0 +1,5 @@
+.DS_Store
+*.dSYM/
+__pycache__/
+submission.zip
+gunrock_web/test.img
